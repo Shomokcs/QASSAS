@@ -21,4 +21,5 @@ Participated in **Defensethon 2026 at Tuwaiq Academy** as part of the QASSAS tea
 Further technical details are withheld to protect the project's intellectual property.
 ## Media Coverage
 
-[![QASSAS on LinkedIn](./images/qassas-linkedin.jpg)](https://www.linkedin.com/posts/first1saudi_aexaeyaepaeuaebaetaewaeu-aepaesaesaeqaeuaeyaepaesabraepaesaexaepaepaehaeyaer-activity-7458042931996962816-hoNf)
+[![QASSAS on LinkedIn](<img width="368" height="457" alt="Screenshot 2026-12-02 092000" src="https://github.com/user-attachments/assets/52ec354a-2a06-4de5-a6d5-1746ff2783bc" />)
+
