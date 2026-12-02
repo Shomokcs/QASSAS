@@ -2,26 +2,23 @@
 
 ## Project Overview
 
-QASSAS is a Saudi project that applies artificial intelligence and computer vision to field investigation and digital analysis.
+QASSAS is an AI-powered project developed to support field observation and analysis through intelligent technologies.
 
-## My Role: Software Lead
+## Team and My Role
 
-- Worked on software development and technical integration.
-- Prepared data and worked on computer vision workflows.
-- Helped build the proof-of-concept prototype.
+**Team of 5 Members**
 
-## Technologies
+**Software Lead**
 
-- Python
-- Computer Vision
-- YOLO
-- Roboflow
-- Raspberry Pi
+Responsible for the complete software development track, including software development, AI implementation, and prototype integration.
 
 ## Achievement
 
-I took part in Defensethon 2026 at Tuwaiq Academy and contributed to an initial prototype.
+Participated in **Defensethon 2026 at Tuwaiq Academy** as part of the QASSAS team.
 
-## Note
+## Intellectual Property
 
-Technical details stay private to protect intellectual property.
+Further technical details are withheld to protect the project's intellectual property.
+## Media Coverage
+
+[![QASSAS on LinkedIn](./images/qassas-linkedin.jpg)](https://www.linkedin.com/posts/first1saudi_aexaeyaepaeuaebaetaewaeu-aepaesaesaeqaeuaeyaepaesabraepaesaexaepaepaehaeyaer-activity-7458042931996962816-hoNf)
