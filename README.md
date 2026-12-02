@@ -16,9 +16,13 @@ Responsible for the complete software development track, including software deve
 
 Participated in **Defensethon 2026 at Tuwaiq Academy** as part of the QASSAS team.
 
-## Intellectual Property
 
-Further technical details are withheld to protect the project's intellectual property.
-<a href="https://www.linkedin.com/posts/first1saudi_aexaeyaepaeuaebaetaewaeu-aepaesaesaeqaeuaeyaepaesabraepaesaexaepaepaehaeyaer-activity-7458042931996962816-hoNf" target="_blank">
-  <img src="https://github.com/user-attachments/assets/52ec354a-2a06-4de5-a6d5-1746ff2783bc" width="368" alt="QASSAS featured on LinkedIn">
-</a>
+<div align="center">
+  <a href="https://www.linkedin.com/posts/first1saudi_aexaeyaepaeuaebaetaewaeu-aepaesaesaeqaeuaeyaepaesabraepaesaexaepaepaehaeyaer-activity-7458042931996962816-hoNf" target="_blank">
+    <img
+      src="https://github.com/user-attachments/assets/52ec354a-2a06-4de5-a6d5-1746ff2783bc"
+      width="320"
+      alt="QASSAS featured on LinkedIn"
+    />
+  </a>
+</div>
